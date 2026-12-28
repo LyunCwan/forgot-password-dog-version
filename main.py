@@ -1,9 +1,12 @@
-"""Push v2 after 675/1,380: renamed-dog swapped for cat/hamster/bank-lie escalation, punch last."""
+"""Forgot Your Password Again: the one-line excuse: one line.
+
+Push v3 after round2 236/2,025, final 29 Dec 03:00 WIB: cat/hamster/bank list tightened to renamed-pet, lied-about-year, third-version escalation, punch last.
+"""
 
 import os
 
-TEXT = "It's my first pet's name plus the year — I just can't remember if Past Me used the cat, the hamster, or the lie I told the bank."
-# gate: one line, verified locally 128/140 chars
+TEXT = 'Past Me used my first pet plus the year — then renamed the pet, lied about the year, and gave the bank a third version.'
+# gate: one line, verified locally 119/140 chars
 
 
 def main() -> None:
