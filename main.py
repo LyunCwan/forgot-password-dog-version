@@ -1,9 +1,9 @@
-"""Forgotten password excuse: dog renamed in 2021, believable personal detail, version twist."""
+"""Push v2 after 675/1,380: renamed-dog swapped for cat/hamster/bank-lie escalation, punch last."""
 
 import os
 
-TEXT = "Again? It's my dog's name plus a year — but we renamed the dog in 2021, and I never updated which version of him I trust."
-# gate: <=140, one believable detail (renamed dog, 2021), login-screen voice; verified locally 121/140
+TEXT = "It's my first pet's name plus the year — I just can't remember if Past Me used the cat, the hamster, or the lie I told the bank."
+# gate: one line, verified locally 128/140 chars
 
 
 def main() -> None:
